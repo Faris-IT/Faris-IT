@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Muhammad%20Faris&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%26%20Technology%20Creator&descSize=18&descAlignY=58" alt="Header" />
+# 👋 Hi, I'm Muhammad Faris
+
+### Software Developer & Technology Creator
 
 <a href="https://github.com/Faris-IT">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+ideas+into+digital+experiences;Web+%C2%B7+Mobile+%C2%B7+Game+Developer;Based+in+Bogor%2C+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;Learn.+Build.+Create.+Repeat." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+ideas+into+digital+experiences;Web+%C2%B7+Mobile+%C2%B7+Game+Developer;Based+in+Bogor%2C+Indonesia;Learn.+Build.+Create.+Repeat." alt="Typing SVG" />
 </a>
 
 <br/>
@@ -13,9 +15,8 @@
     <img src="https://img.shields.io/github/followers/Faris-IT?style=for-the-badge&logo=github&label=Followers&color=181717" alt="GitHub Followers" />
   </a>
   <a href="https://github.com/Faris-IT?tab=repositories">
-    <img src="https://img.shields.io/github/repos/Faris-IT?style=for-the-badge&logo=github&label=Public%20Repositories&color=181717" alt="Public Repositories" />
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FFaris-IT&query=%24.public_repos&style=for-the-badge&logo=github&label=Public%20Repositories&color=181717" alt="Public Repositories" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Faris-IT&style=for-the-badge&label=Profile%20Views&color=0e75b6" alt="Profile Views" />
 </p>
 
 </div>
@@ -173,6 +174,5 @@ I'm always interested in connecting with fellow developers, creators, and techno
 
 **Thanks for visiting my profile! 🚀**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer" />
 
 </div>
