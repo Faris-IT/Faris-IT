@@ -1,12 +1,12 @@
- <div align="center">
+<div align="center">
 
-# 👋 Hi, I'm Muhammad Faris
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Muhammad%20Faris&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%26%20Technology%20Creator&descSize=18&descAlignY=58" alt="Header" />
 
-### Software Developer & Technology Creator
+<a href="https://github.com/Faris-IT">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+ideas+into+digital+experiences;Web+%C2%B7+Mobile+%C2%B7+Game+Developer;Based+in+Bogor%2C+Indonesia+%F0%9F%87%AE%F0%9F%87%A9;Learn.+Build.+Create.+Repeat." alt="Typing SVG" />
+</a>
 
-**Building ideas into digital experiences.**
-
-I enjoy exploring technology, developing software, creating games, and turning ideas into practical digital products.
+<br/>
 
 <p>
   <a href="https://github.com/Faris-IT">
@@ -15,9 +15,7 @@ I enjoy exploring technology, developing software, creating games, and turning i
   <a href="https://github.com/Faris-IT?tab=repositories">
     <img src="https://img.shields.io/github/repos/Faris-IT?style=for-the-badge&logo=github&label=Public%20Repositories&color=181717" alt="Public Repositories" />
   </a>
-  <a href="https://github.com/Faris-IT">
-    <img src="https://komarev.com/ghpvc/?username=Faris-IT&style=for-the-badge&color=blueviolet" alt="Profile Views" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Faris-IT&style=for-the-badge&label=Profile%20Views&color=0e75b6" alt="Profile Views" />
 </p>
 
 </div>
@@ -25,6 +23,8 @@ I enjoy exploring technology, developing software, creating games, and turning i
 ---
 
 ## 🚀 About Me
+
+I enjoy exploring technology, developing software, creating games, and turning ideas into practical digital products.
 
 - 💻 Interested in **Software Development**
 - 🌐 Exploring **Web Development**
@@ -34,7 +34,7 @@ I enjoy exploring technology, developing software, creating games, and turning i
 - 🌱 Always learning, experimenting, and improving
 - 🤝 Open to collaboration and exchanging ideas
 
-My goal is to continuously grow as a developer by building projects, exploring new technologies, and sharing what I learn.
+> My goal is to continuously grow as a developer by building projects, exploring new technologies, and sharing what I learn.
 
 ---
 
@@ -62,9 +62,11 @@ Technologies I have worked with or am currently exploring.
 
 ### Game Development
 
-- Construct 3
-- HTML5 Canvas
-- JavaScript Game Development
+<p>
+  <img src="https://img.shields.io/badge/Construct%203-1B1B1B?style=for-the-badge&logo=construct3&logoColor=white" alt="Construct 3" />
+  <img src="https://img.shields.io/badge/HTML5%20Canvas-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 Canvas" />
+  <img src="https://img.shields.io/badge/JavaScript%20Games-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript Game Development" />
+</p>
 
 ---
 
@@ -72,37 +74,36 @@ Technologies I have worked with or am currently exploring.
 
 A selection of projects I've worked on and explored.
 
-### 🎮 Mufa Games
-
-A personal browser game platform featuring independently accessible games.
-
-**Focus:** Web Development · Game Platform · JavaScript
-
-[View Repository](https://github.com/Faris-IT/mufa-games)
-
-### 🛒 Shop Flutter
-
-A Flutter application project focused on shopping for computer equipment.
-
-**Focus:** Mobile Development · Flutter · Dart
-
-[View Repository](https://github.com/Faris-IT/shop_flutter)
-
-### 🌱 Eco Venture
-
-A web development project exploring application development with Laravel Blade.
-
-**Focus:** Web Development · PHP · Blade
-
-[View Repository](https://github.com/Faris-IT/eco-venture)
-
-### 🐍 Mufa Snake
-
-A browser-based arcade game featuring multiple game modes and achievements.
-
-**Focus:** JavaScript · HTML5 · CSS3
-
-[View Repository](https://github.com/Faris-IT/snake-game)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎮 Mufa Games</h3>
+      <p>A personal browser game platform featuring independently accessible games.</p>
+      <p><b>Focus:</b> Web Development · Game Platform · JavaScript</p>
+      <a href="https://github.com/Faris-IT/mufa-games">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐍 Mufa Snake</h3>
+      <p>A browser-based arcade game featuring multiple game modes and achievements.</p>
+      <p><b>Focus:</b> JavaScript · HTML5 · CSS3</p>
+      <a href="https://github.com/Faris-IT/snake-game">View Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 Shop Flutter</h3>
+      <p>A Flutter application project focused on shopping for computer equipment.</p>
+      <p><b>Focus:</b> Mobile Development · Flutter · Dart</p>
+      <a href="https://github.com/Faris-IT/shop_flutter">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌱 Eco Venture</h3>
+      <p>A web development project exploring application development with Laravel Blade.</p>
+      <p><b>Focus:</b> Web Development · PHP · Blade</p>
+      <a href="https://github.com/Faris-IT/eco-venture">View Repository →</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -126,10 +127,9 @@ A browser-based arcade game featuring multiple game modes and achievements.
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Faris-IT&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Faris-IT&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Faris-IT&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+<img width="95%" src="https://streak-stats.demolab.com/?user=Faris-IT&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
 
@@ -172,5 +172,7 @@ I'm always interested in connecting with fellow developers, creators, and techno
 *Turning curiosity into creativity, one project at a time.*
 
 **Thanks for visiting my profile! 🚀**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer" />
 
 </div>
