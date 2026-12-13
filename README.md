@@ -78,10 +78,10 @@ A selection of projects I've worked on and explored.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎮 Mufa Games</h3>
-      <p>A personal browser game platform featuring independently accessible games.</p>
-      <p><b>Focus:</b> Web Development · Game Platform · JavaScript</p>
-      <a href="https://github.com/Faris-IT/mufa-games">View Repository →</a>
+      <h3>🏫 E-Ekskul</h3>
+      <p>A school extracurricular registration system built with native PHP and MySQL.</p>
+      <p><b>Focus:</b> Web Development · PHP · MySQL</p>
+      <a href="https://github.com/Faris-IT/e-ekskul">View Repository →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🐍 Mufa Snake</h3>
